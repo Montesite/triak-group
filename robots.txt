@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.triakgroup.com.br/sitemap.xml
+Sitemap: https://triakgroup.com.br/sitemap.xml
